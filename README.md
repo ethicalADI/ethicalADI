@@ -2,14 +2,13 @@
 
 [![@Aditya Kumar's Holopin board](https://www.holopin.me/adityarathi1107)](https://holopin.io/@adityarathi1107)
 
-<h1 align="center">Hey there <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30px"height="30px"> I'm <a href="https://in.linkedin.com/in/aditya-kumar-76b58b225">ADITYA KUMAR<a></h1>
-<h4 align="center">
-Third Year Information Technology undergrad from Army Institute of Technology - Pune (2025), with deep interests in Data Structures and Algorithms.
-<br/>
+<h1 align="center">Hey there 👋 I'm <a href="https://in.linkedin.com/in/aditya-kumar-76b58b225">Aditya Kumar</a></h1>
 
-I enjoy learning new things. I have good Problem Solving Skills and love to code.
-<br/>
- </h4>
+<h4 align="center">
+Associate Software Developer passionate about building scalable applications using React.js, Java, Spring Boot, and MySQL.
+<br/><br/>
+Interested in Full-Stack Development, Data Structures & Algorithms, and learning new technologies.
+</h4>
 
 <h2 align="center">I'm a Competitive Programmer.</h2>
 <p align="center">
